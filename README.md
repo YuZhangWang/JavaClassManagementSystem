@@ -30,7 +30,7 @@
 | 原始目录 | `Java/03ClassManagementSystem` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaClassManagementSystem`](https://github.com/YuZhangWang/JavaClassManagementSystem) |
-| 配套博客 | [Class Management System](https://yuzhang.wang/project-java-class-management-system/) |
+| 配套博客 | [Class Management System](https://yuzhang.wang/263-java-class-management-system/) |
 
 ## 目录结构
 
@@ -124,7 +124,7 @@ public class ClassManageSystem
 
 ## 相关文章
 
-- 博客文章：[Class Management System](https://yuzhang.wang/project-java-class-management-system/)
+- 博客文章：[Class Management System](https://yuzhang.wang/263-java-class-management-system/)
 - GitHub 仓库：[JavaClassManagementSystem](https://github.com/YuZhangWang/JavaClassManagementSystem)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
